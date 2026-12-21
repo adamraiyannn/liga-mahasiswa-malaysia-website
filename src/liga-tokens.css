@@ -1,0 +1,10 @@
+@font-face{font-family:America;src:url('/fonts/america-regular.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:America;src:url('/fonts/america-medium.woff2') format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:America;src:url('/fonts/america-bold.woff2') format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:Exposure;src:url('/fonts/exposure.woff2') format('woff2');font-weight:400;font-style:italic;font-display:swap}
+
+/* LIGA's existing collection palette, mapped to landing-page roles.
+   Layer order: content 0, header 10, intro 30, native modal top layer. */
+:root{--black:#000;--ink:#141414;--graphite:#404040;--silver:#bdbdbd;--paper:#f2f2f2;--white:#fff;--page-bg:var(--black);--page-fg:var(--white);--surface:var(--ink);--muted:var(--silver);--rule:var(--graphite);--control-border:var(--silver);--radius:4px;--gutter:clamp(24px,5vw,96px);--content-width:1480px;--header-height:80px;--ease:cubic-bezier(.22,.8,.25,1);--duration:200ms;color-scheme:dark;font-family:America,Arial,sans-serif;font-synthesis:none;-webkit-font-smoothing:antialiased}
+:root[data-theme="light"]{--page-bg:var(--white);--page-fg:var(--black);--surface:var(--paper);--muted:var(--graphite);--rule:var(--silver);--control-border:var(--graphite);color-scheme:light}
+:root{--section-image-opacity:.075;--section-image-fade:linear-gradient(to bottom,transparent 0%,#000 18%,#000 82%,transparent 100%)}

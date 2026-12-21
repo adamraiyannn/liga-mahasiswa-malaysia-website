@@ -1,0 +1,7 @@
+{
+  "Liga Mahasiswa UM": { "id": "um", "shortName": "UM", "instagram": "ligamahasiswa.um", "logo": "/media/branches/provided-1.svg" },
+  "Liga Mahasiswa USM": { "id": "usm", "shortName": "USM", "instagram": "ligamahasiswa.usm" },
+  "Liga Mahasiswa UTM": { "id": "utm", "shortName": "UTM", "instagram": "ligamahasiswautm", "logo": "/media/branches/provided-3.svg" },
+  "Liga Mahasiswa UniSZA": { "id": "unisza", "shortName": "UniSZA", "instagram": "ligamahasiswa.unisza", "logo": "/media/branches/provided-2.svg" },
+  "SPARC UTeM": { "id": "sparc", "shortName": "SPARC UTeM", "instagram": "sparc.utem" }
+}

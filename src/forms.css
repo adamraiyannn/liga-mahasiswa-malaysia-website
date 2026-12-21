@@ -1,0 +1,71 @@
+/* Readable forms and public-card preview. No field values are persisted. */
+.registration-intro p{font-size:24px;line-height:1.4;letter-spacing:-.025em;margin-top:-20px}
+.form-connection-note,.directory-notice{max-width:760px;font-size:16px;line-height:1.7;color:var(--muted);margin-block:28px 48px}
+.registration-layout{display:grid;grid-template-columns:200px minmax(0,820px);gap:64px;align-items:start}
+.form-outline{display:flex;flex-direction:column;position:sticky;top:calc(var(--header-height) + 32px);gap:8px}
+.form-outline a{display:flex;align-items:center;min-height:44px;font-size:18px;color:var(--muted)}
+.form-outline a:hover,.form-outline a:focus-visible{color:var(--page-fg);text-decoration:underline;text-underline-offset:6px}
+.registration-form{min-width:0}
+.registration-form fieldset{border:0;border-top:1px solid var(--rule);padding:32px 0 64px;margin:0;min-width:0;scroll-margin-top:112px}
+.registration-form legend{padding:0 24px 0 0;font-size:30px;letter-spacing:-.035em;font-weight:500}
+.form-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 24px}
+.form-field{display:flex;flex-direction:column;gap:12px;min-width:0}
+.form-field.full-width{grid-column:1/-1}
+.form-field label,.member-search label{font-size:18px;line-height:1.55}
+.form-field label>span{font-size:16px;color:var(--muted)}
+.form-field input,.form-field textarea,.form-field select,.member-search input{width:100%;min-width:0;min-height:54px;padding:14px 16px;border:1px solid var(--rule);border-radius:4px;font:400 18px/1.5 America,Arial,sans-serif;background:var(--page-bg);color:var(--page-fg);caret-color:var(--page-fg);transition:border-color 150ms}
+.form-field input:hover,.form-field textarea:hover,.form-field select:hover,.member-search input:hover{border-color:var(--control-border)}
+.form-field input:focus-visible,.form-field textarea:focus-visible,.form-field select:focus-visible,.member-search input:focus-visible{outline:2px solid var(--page-fg);outline-offset:3px;border-color:var(--page-fg)}
+.form-field select{padding-right:32px;cursor:pointer}
+.form-field textarea{resize:vertical;min-height:110px}
+.form-field input::placeholder,.member-search input::placeholder{color:var(--muted);opacity:1}
+.form-field input:user-invalid,.form-field select:user-invalid,.form-field textarea:user-invalid{outline:2px solid var(--page-fg);outline-offset:3px;border-style:dashed}
+/* Study-year slider: a full-width hairline rule with solid progress. The current
+   value sits beside the label so the track can use the whole field width. */
+#tahun-field{gap:10px}
+.tahun-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px}
+.tahun-head>label{flex:1}
+.form-field .tahun-head output{flex:none;min-width:2ch;text-align:right;font-size:40px;line-height:1;font-weight:500;letter-spacing:-.045em;font-variant-numeric:tabular-nums}
+.form-field #tahun{appearance:none;-webkit-appearance:none;width:100%;height:2px;min-height:0;padding:0;margin:0;border:0;border-radius:999px;background-color:var(--rule);background-image:linear-gradient(to right,var(--page-fg) var(--tahun-progress,0%),var(--rule) var(--tahun-progress,0%));cursor:pointer}
+.form-field #tahun::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;width:22px;height:22px;border:0;border-radius:50%;background:var(--page-fg);box-shadow:0 0 0 4px var(--page-bg);cursor:grab;transition:transform 150ms var(--ease)}
+.form-field #tahun:active::-webkit-slider-thumb{transform:scale(1.12);cursor:grabbing}
+.form-field #tahun::-moz-range-track{height:2px;border-radius:999px;background:var(--rule)}
+.form-field #tahun::-moz-range-progress{height:2px;border-radius:999px;background:var(--page-fg)}
+.form-field #tahun::-moz-range-thumb{width:22px;height:22px;border:0;border-radius:50%;background:var(--page-fg);box-shadow:0 0 0 4px var(--page-bg);cursor:grab}
+.tahun-scale{display:flex;justify-content:space-between;font-size:13px;line-height:1.3;color:var(--muted);font-variant-numeric:tabular-nums;margin-top:-2px}
+@media(max-width:700px){.form-field .tahun-head output{font-size:32px}}
+@media(prefers-reduced-motion:reduce){.form-field #tahun::-webkit-slider-thumb{transition:none}}
+.form-actions{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.form-actions>span{font-size:16px;color:var(--muted)}
+.form-review{margin-top:48px;border-top:1px solid var(--rule);padding-top:32px;scroll-margin-top:112px}
+.form-review h2{margin-bottom:20px;font-size:32px}
+.form-review p{font-size:18px;line-height:1.7;max-width:650px}
+.form-review dl{margin-block:28px}
+.form-review dt{font-size:16px;color:var(--muted);margin-top:24px}
+.form-review dd{font-size:18px;line-height:1.65;margin:8px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.member-directory{max-width:1050px}
+.member-search{max-width:760px}
+.member-search>div{display:flex;gap:16px;margin-top:16px}
+.member-search input{flex:1}
+.member-search .control-button{padding-inline:28px}
+.member-examples{display:flex;align-items:center;gap:24px;margin-top:16px;font-size:16px}
+.member-examples>span{color:var(--muted)}
+.member-search-status{font-size:18px;line-height:1.65;color:var(--muted);margin-block:36px 24px}
+.member-results{display:grid;grid-template-columns:1fr;gap:28px;max-width:680px}
+.member-business-card{border:1px solid var(--control-border);background:var(--surface);padding:32px;position:relative;overflow:hidden;transform-origin:center;transition:transform 250ms var(--ease);will-change:transform}
+.member-business-card::before{content:'';position:absolute;right:-40px;top:-70px;width:260px;height:260px;border:1px solid var(--rule);border-radius:50%;pointer-events:none}
+.member-card-top,.member-card-bottom{display:flex;align-items:center;justify-content:space-between;gap:24px;position:relative}
+.member-id{font-size:32px;line-height:1;font-weight:500;letter-spacing:-.035em;font-variant-numeric:tabular-nums}
+.member-card-person{display:flex;align-items:center;gap:28px;margin-block:32px}
+.member-card-person img{width:100px;height:125px;object-fit:cover;flex:none}
+.route-main .member-card-person h2{font-size:30px;letter-spacing:-.035em;line-height:1.2;margin-bottom:12px}
+.member-card-person p{font-size:16px;line-height:1.6;color:var(--muted)}
+.member-card-bottom{padding-top:18px;border-top:1px solid var(--rule);font-size:16px;line-height:1.5}
+.member-card-bottom>span:last-child{color:var(--muted)}
+@media(max-width:1000px){.registration-layout{grid-template-columns:150px minmax(0,1fr);gap:36px}}
+@media(max-width:700px){.registration-layout{grid-template-columns:1fr;gap:32px}.form-outline{position:static;flex-direction:row;gap:24px;flex-wrap:wrap}.form-outline a{font-size:16px}.registration-form legend{font-size:28px}.form-fields{grid-template-columns:1fr;gap:24px}.registration-form fieldset{padding-bottom:48px}.registration-intro p{font-size:22px;margin-top:-12px}.form-connection-note{margin-bottom:28px}.member-search>div{flex-direction:column;gap:12px}.member-search .control-button{align-self:flex-start;min-width:140px}.member-business-card{padding:24px}.member-card-person{gap:20px;margin-block:28px}.member-card-person img{width:80px;height:110px}.member-card-person h2{font-size:24px}.member-card-person p{font-size:16px}.member-card-bottom{align-items:flex-start;gap:16px}.member-card-bottom>span:first-child{max-width:190px}}
+@media(max-width:360px){.member-business-card{padding:20px}.member-card-person{align-items:flex-start;gap:16px}.member-card-person img{width:66px;height:92px}.member-card-person h2{font-size:22px}.member-card-person p{font-size:16px}}
+@media(prefers-reduced-motion:reduce){.member-business-card{transition:none;transform:none!important}}
+.registration-form input,.registration-form select,.registration-form textarea{scroll-margin-top:112px}
+@media(max-width:700px){.route-main .member-card-person h2{font-size:24px}}
+@media(max-width:360px){.route-main .member-card-person h2{font-size:22px}}

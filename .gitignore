@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.cache/
+.wrangler/
+# Do not commit downloaded service-account keys. Use .env / GitHub Secrets.
+*service-account*.json
+*.pem
+*.key
+data/*.tmp
+data/*.next.json

@@ -1,0 +1,2 @@
+/* Keep the chrome and background stable; reveal content, not page snapshots. */
+@view-transition { navigation: none; }

@@ -1,0 +1,76 @@
+/* Documentation-only layout. Production tokens and controls are imported by the page. */
+.system-page{--system-gap:clamp(56px,7vw,104px)}
+.system-header{height:80px;position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:24px;padding-inline:clamp(20px,4vw,64px);background:var(--page-bg);border-bottom:1px solid var(--rule)}
+.system-header>span{font-size:14px;color:var(--muted)}
+.system-header>button{margin-left:auto}
+.system-layout{display:grid;grid-template-columns:200px minmax(0,1fr);gap:clamp(32px,5vw,80px);width:min(100%,1480px);margin:auto;padding-inline:clamp(20px,4vw,64px)}
+.system-index{position:sticky;top:112px;align-self:start;padding-block:40px}
+.system-index nav{display:flex;flex-direction:column;gap:4px;margin-bottom:36px}
+.system-index nav a{display:flex;align-items:center;min-height:44px;font-size:15px;color:var(--muted)}
+.system-index nav a:hover,.system-index nav a[aria-current]{color:var(--page-fg)}
+.system-index nav a[aria-current]{font-family:Arial,Helvetica,sans-serif;font-weight:700}
+.system-page main{min-width:0}
+.system-page section{scroll-margin-top:104px}
+.system-intro{padding-block:80px var(--system-gap)}
+.system-intro h1{font-size:clamp(44px,5.6vw,80px);line-height:1.08;letter-spacing:-.04em}
+.system-intro h1 em,.system-image-demo em{font-family:Exposure,Georgia,serif;font-weight:400}
+.system-lead{font-size:clamp(19px,2vw,25px);line-height:1.5;max-width:42ch;margin-top:32px}
+.system-summary{display:flex;flex-wrap:wrap;gap:12px 28px;margin-block:40px 24px;padding-block:20px;border-block:1px solid var(--rule);font-size:14px}
+.system-note{font-size:14px;line-height:1.7;color:var(--muted);max-width:75ch;margin-top:20px}
+.system-section{padding-block:var(--system-gap);border-top:1px solid var(--rule)}
+.system-section-title{margin-bottom:40px}
+.system-section-title h2{font-size:clamp(32px,3.3vw,48px);letter-spacing:-.035em;line-height:1.12}
+.system-section-title>p{font-size:17px;line-height:1.6;color:var(--muted);margin-top:16px;max-width:60ch}
+.system-page h3{font-size:22px;line-height:1.3;letter-spacing:-.02em}
+.system-page code{font:13px/1.6 Consolas,monospace;overflow-wrap:anywhere}
+.font-specimen{display:grid;grid-template-columns:minmax(180px,.8fr) minmax(0,1.4fr);gap:32px;padding-block:32px;border-top:1px solid var(--rule)}
+.font-specimen>div>p:not(:first-child){font-size:14px;color:var(--muted);margin-block:8px}
+.font-preview>p:first-child{font-size:clamp(28px,3.2vw,46px);line-height:1.25;letter-spacing:-.025em;overflow-wrap:anywhere}
+.font-preview>span{display:inline-block;margin:16px 12px 0 0;font-size:15px}
+.font-preview small{display:block;margin-top:20px;font:400 14px/1.65 America,Arial,sans-serif;color:var(--muted)}
+.weight-400{font-weight:400}.weight-500{font-weight:500}
+.font-preview.exposure>p{font-family:Exposure,Georgia,serif;font-style:italic}
+.font-preview.gotham>p{font-family:Gotham Black,Arial,sans-serif;font-weight:900;font-size:64px;letter-spacing:-.065em}
+.font-preview.arial>p{font-family:Arial,Helvetica,sans-serif;font-weight:700}
+.system-table-wrap{overflow-x:auto;margin-top:32px}
+.system-page table{width:100%;border-collapse:collapse;text-align:left;font-size:15px;line-height:1.65}
+.system-page caption{text-align:left;font-size:16px;font-weight:500;margin-bottom:16px}
+.system-page th,.system-page td{vertical-align:top;padding:16px 16px 16px 0;border-bottom:1px solid var(--rule)}
+.system-page th{font-size:13px;color:var(--muted);font-weight:500}
+.system-page td:first-child{min-width:135px}
+.system-swatches{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 20px}
+.system-swatches>div{display:flex;flex-direction:column;gap:8px}
+.system-swatches>div>span{display:block;height:100px;border:1px solid var(--rule)}
+.system-swatches strong{font-size:16px;font-weight:500}
+.system-swatches code{color:var(--muted)}
+.system-spacing{display:flex;align-items:flex-start;flex-wrap:wrap;gap:28px;padding-block:24px}
+.system-spacing>div{min-width:40px;font-size:14px;color:var(--muted)}
+.system-spacing span{display:block;width:var(--space);height:var(--space);background:var(--page-fg);margin-bottom:16px}
+.system-demo{padding:28px 0;border-top:1px solid var(--rule)}
+.system-control-row{display:flex;align-items:center;flex-wrap:wrap;gap:16px}
+.system-demo .form-field{max-width:580px;margin-block:0 24px}
+.system-demo>p:not(.system-note){font-size:16px;line-height:1.7;max-width:65ch;margin-top:16px}
+.system-card-spec{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:center;padding-block:40px}
+.system-card{container-type:inline-size;aspect-ratio:7/4;background:var(--ink);color:#fff;border:1px solid #666b74;border-radius:4px;display:flex;flex-direction:column;justify-content:space-between;position:relative;padding:5%;overflow:hidden;isolation:isolate}
+.system-card-top{display:flex;justify-content:space-between;align-items:center;font-size:12px;gap:16px}
+.system-card-top .liga-wordmark{font-size:24px}
+.system-card h3{font:700 clamp(20px,2.5vw,32px)/1.1 Arial,Helvetica,sans-serif;margin-bottom:10px}
+.system-card p{font-size:14px;line-height:1.4}
+.system-card-watermark{position:absolute;bottom:0;right:-8px;z-index:-1;font:900 7vw/.9 Gotham Black,Arial,sans-serif;color:rgb(255 255 255/.07);letter-spacing:-.065em}
+.system-card-spec>div>p{font-size:15px;line-height:1.7;color:var(--muted);margin-top:16px}
+.system-card-spec .control-link{font-size:15px;margin-top:12px}
+.system-indicator-demo{display:flex;flex-direction:column;align-items:center;gap:24px;width:44px;padding-block:24px}
+.system-indicator-demo span{display:block;width:2px;height:20px;background:var(--rule)}
+.system-indicator-demo .selected{height:30px;background:var(--page-fg)}
+.system-image-demo{position:relative;isolation:isolate;min-height:300px;display:flex;flex-direction:column;justify-content:center;gap:24px;padding:40px 24px}
+.system-image-demo::before{content:'';position:absolute;inset:0;z-index:-1;background:url('/media/movement/solidariti.webp') center/cover;filter:grayscale(1);opacity:var(--section-image-opacity);mask-image:var(--section-image-fade)}
+.system-image-demo>p{font-size:clamp(30px,4vw,52px);line-height:1.15;letter-spacing:-.03em}
+.system-prose{max-width:65ch;font-size:17px;line-height:1.7}
+.system-prose p{margin-top:24px}
+.system-sources{display:grid;grid-template-columns:minmax(180px,1fr) 1.2fr;gap:24px 32px;font-size:15px;line-height:1.6}
+.system-sources dt{overflow-wrap:anywhere;font-weight:500}
+.system-sources dd{margin:0;color:var(--muted)}
+.system-footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:24px;padding-block:40px;border-top:1px solid var(--rule);font-size:14px;color:var(--muted)}
+@media(min-width:1800px){.system-card-watermark{font-size:126px}}
+@media(max-width:1000px){.system-layout{grid-template-columns:160px minmax(0,1fr);gap:32px}.font-specimen{grid-template-columns:1fr;gap:20px}.system-card-spec{grid-template-columns:1fr}.system-card{max-width:504px;min-height:230px}.system-card-watermark{font-size:120px}.system-sources{grid-template-columns:1fr;gap:8px}.system-sources dd{margin-bottom:20px}}
+@media(max-width:700px){.system-header{height:72px;gap:16px}.system-header>span{font-size:12px}.system-header .liga-wordmark{font-size:26px}.system-layout{display:block}.system-index{position:static;padding-block:20px 0}.system-index nav{display:flex;flex-direction:row;overflow-x:auto;gap:24px;margin:0}.system-index nav a{white-space:nowrap;font-size:14px}.system-index>.control-link{display:none}.system-intro{padding-top:44px}.system-intro h1{font-size:clamp(38px,9vw,60px)}.system-section-title{margin-bottom:28px}.system-summary{display:grid;gap:12px}.system-swatches{grid-template-columns:repeat(2,minmax(0,1fr))}.system-swatches>div>span{height:80px}.system-page table{font-size:14px}.system-page td:first-child{min-width:110px}.system-card{min-height:0;padding:6%;}.system-card h3{font-size:24px}.system-card p{font-size:13px}.system-card-top .liga-wordmark{font-size:20px}.system-card-top{font-size:10px}.system-card-watermark{font-size:24vw}.system-page section{scroll-margin-top:92px}}

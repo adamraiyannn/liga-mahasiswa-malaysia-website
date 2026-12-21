@@ -1,0 +1,16 @@
+/* Only the approved collection's control, navigation, feedback, and motion
+   rules are reused. Page composition and typography are intentionally separate. */
+:root{--control-radius:4px;--control-duration:180ms;--control-ease:cubic-bezier(.2,.7,.2,1)}
+.control-button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 20px;gap:16px;font:500 12px/1.5 America,Arial,sans-serif;border:1px solid transparent;border-radius:var(--control-radius);white-space:nowrap;transition:background var(--control-duration),color var(--control-duration),border-color var(--control-duration),transform var(--control-duration)}
+.control-primary{background:var(--page-fg);color:var(--page-bg)}
+.control-primary:not(:disabled):hover{background:var(--silver);color:var(--black)}
+.control-outline{border-color:var(--control-border);color:var(--page-fg)}
+.control-outline:not(:disabled):hover{background:var(--page-fg);color:var(--page-bg);border-color:var(--page-fg)}
+.control-ghost:not(:disabled):hover{background:var(--surface)}
+.control-button:not(:disabled):active,.control-icon:not(:disabled):active{transform:scale(.97)}
+.control-button:disabled{opacity:.35;cursor:not-allowed}
+.control-icon{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;border:1px solid var(--rule);border-radius:var(--control-radius);font-size:22px;line-height:1;transition:background var(--control-duration),border-color var(--control-duration),transform var(--control-duration)}
+.control-icon:not(:disabled):hover{background:var(--surface);border-color:var(--page-fg)}
+.control-link{display:inline-flex;align-items:center;min-height:44px;font-size:12px;line-height:1.5}
+.control-link:hover{text-decoration:underline;text-underline-offset:5px}
+@media(prefers-reduced-motion:reduce){.control-button,.control-icon{transition:none}}

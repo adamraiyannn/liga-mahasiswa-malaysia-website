@@ -1,0 +1,36 @@
+/* Compact, full-bleed campus bands. Separation comes from surfaces, not rules. */
+body[data-page="kampus"]:not(.chapter-page) .route-main::before{display:none}
+body[data-page="kampus"]:not(.chapter-page) .route-main{padding-bottom:0}
+#campus-presentations{display:grid;gap:clamp(32px,5vw,64px)}
+.campus-presentation{--campus-surface:var(--page-bg);--campus-position:25% 25%;position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(240px,.9fr) minmax(0,1.1fr);align-items:center;gap:clamp(40px,6vw,88px);box-sizing:border-box;padding-block:56px;scroll-margin-top:var(--header-height)}
+.campus-presentation::before,.campus-presentation::after{content:'';position:absolute;top:0;bottom:0;left:calc(50% - 50vw);width:100vw;pointer-events:none}
+.campus-presentation::before{z-index:-2;background:var(--campus-surface);mask-image:var(--section-image-fade)}
+.campus-presentation::after{z-index:-1;background:var(--campus-photo) var(--campus-position)/cover no-repeat;filter:grayscale(1);opacity:var(--section-image-opacity);mask-image:var(--section-image-fade)}
+.campus-presentation:nth-child(even){--campus-position:80% 75%}
+.campus-presentation:nth-child(3n){--campus-position:50% 50%}
+.campus-presentation:nth-child(4n){--campus-position:15% 90%}
+.campus-presentation:nth-child(5n){--campus-position:90% 15%}
+.campus-presentation:nth-child(even)::after{background-size:125% auto}
+.campus-presentation:not(.has-campus-logo){grid-template-columns:1fr;padding-left:calc(45% + clamp(20px,3vw,44px))}
+.campus-emblem{display:grid;place-items:center;min-width:0;width:min(100%,360px);height:360px;justify-self:center;overflow:visible;perspective:1000px}
+a.campus-emblem:focus-visible{outline:2px solid var(--page-fg);outline-offset:12px;border-radius:4px}
+.campus-logo-plane{display:block;position:relative;width:calc(100% - 32px);height:calc(100% - 32px);transform-style:preserve-3d;transform:rotateX(calc(6deg + var(--logo-rx,0deg))) rotateY(calc(-12deg + var(--logo-ry,0deg)));transition:transform 160ms ease-out}
+.campus-logo-plane img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;filter:none;pointer-events:none;transform:translateZ(14px) scale(var(--campus-logo-scale,1))}
+#sparc .campus-emblem{width:min(100%,480px)}
+#sparc{--campus-logo-scale:1}
+.campus-identity{min-width:0;align-self:stretch;display:flex;flex-direction:column}
+.route-main .campus-identity h2{font:500 clamp(30px,3.4vw,48px)/1.12 America,Arial,sans-serif;letter-spacing:-.035em;max-width:24ch;margin:0;text-wrap:balance;overflow-wrap:break-word}
+.campus-slogan{font:italic 400 clamp(22px,2.1vw,28px)/1.45 Exposure,Georgia,serif;letter-spacing:-.015em;max-width:36ch;margin:20px 0 0;text-wrap:pretty}
+.campus-principles{margin-top:24px}
+.campus-principles h3{font-size:16px;font-weight:400;color:var(--muted);line-height:1.5;margin:0 0 10px}
+.campus-principles ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.campus-principles li{font-size:clamp(20px,1.8vw,24px);line-height:1.4;letter-spacing:-.02em;margin:0;text-wrap:pretty}
+.campus-social{display:inline-flex;align-self:flex-start;font-size:16px;margin-top:auto;padding-top:24px;overflow-wrap:anywhere;max-width:100%}
+@media(max-width:700px){.campus-presentation,.campus-presentation:not(.has-campus-logo){grid-template-columns:1fr;gap:24px;padding:40px 0}.campus-emblem{width:min(72%,250px)}#sparc .campus-emblem{width:min(100%,350px);aspect-ratio:.9}.campus-identity{width:100%}.route-main .campus-identity h2{font-size:32px;max-width:23ch}.campus-slogan{margin-top:18px}.campus-principles{margin-top:22px}.campus-social{margin-top:22px}.campus-presentation:nth-child(even)::after{background-size:auto 120%}}
+@media(max-width:360px){.route-main .campus-identity h2{font-size:29px}}
+@media(max-width:700px){.campus-emblem,#sparc .campus-emblem{height:250px;aspect-ratio:auto}.campus-social{align-self:center;margin-top:auto;padding-top:22px}}
+/* On stacked layouts, align the whole identity with the centred emblem. */
+@media(max-width:700px){.campus-identity{text-align:center}.route-main .campus-identity h2,.campus-slogan{margin-inline:auto}.campus-principles li{text-wrap:balance}.campus-social{justify-content:center}}
+@media(max-height:500px) and (min-width:701px){.campus-presentation{padding-block:36px;gap:40px}.campus-emblem{width:min(100%,250px)}#sparc .campus-emblem{width:min(100%,330px)}.route-main .campus-identity h2{font-size:30px}.campus-slogan{font-size:22px;margin-top:16px}.campus-principles{margin-top:18px}.campus-social{margin-top:18px}}
+@media(prefers-reduced-motion:reduce){.campus-logo-plane{transform:none;transition:none}.campus-logo-plane img{transform:scale(var(--campus-logo-scale,1))}}
+@media(max-height:500px) and (min-width:701px){.campus-emblem,#sparc .campus-emblem{height:250px}}

@@ -1,0 +1,276 @@
+{
+  "version": 1,
+  "status": "ready",
+  "national": [
+    {
+      "role": "Presiden",
+      "name": "'Alyaah Hani",
+      "image": "/media/committee/859d18d373a063fc44e9ec4f7c873b203dcc6c79c7dab1692f3bda56de2435d2.webp"
+    },
+    {
+      "role": "Timbalan Presiden",
+      "name": "Allysia Emilly",
+      "image": "/media/committee/41479cc37c22672f6958d93b3532e10c7ea4ae70a2511157d8ca292d92ed326f.webp"
+    },
+    {
+      "role": "Setiausaha",
+      "name": "Adam Raiyan",
+      "image": "/media/committee/2a45a76aa7e917b33ebbcdca77c11d5b85dcfdf1c0bee41164dc6d5041b21e53.webp"
+    },
+    {
+      "role": "Bendahari",
+      "name": "'Irfan Wafiy",
+      "image": "/media/committee/c83a70c6b930b0a95cfb21f4978c7f68629bdc5b4912b558746f7d3321bdc1da.webp"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "um",
+      "name": "Liga Mahasiswa Universiti Malaya",
+      "shortName": "Liga Mahasiswa UM",
+      "members": [
+        {
+          "role": "Presiden",
+          "name": "Izzat Izdanish",
+          "image": "/media/committee/b3c98f83f9cef5c2c6323640191a50f0fab3d7c0f0c340c3c27d1e28cb9f30d8.webp"
+        },
+        {
+          "role": "Timbalan Presiden",
+          "name": "Danial Dini",
+          "image": "/media/committee/d9edb0d82a9c7039b6f583cde90bdc60549cc1ee2e56d92657a847c2e376c162.webp"
+        },
+        {
+          "role": "Setiausaha",
+          "name": "Suriani Ebrahim",
+          "image": "/media/committee/5168eb2187d78c2593f6b27906d9aa63717c4ac0ba91dc674229642235e9f6a1.webp"
+        },
+        {
+          "role": "Bendahari",
+          "name": "Kanchana Suriyakumaran",
+          "image": "/media/committee/0fd1ce048f2a8b65a34b3e3458ffcc94354348ddf81ad945cdaaefd2ed5da2fc.webp"
+        }
+      ],
+      "instagram": "ligamahasiswa.um",
+      "logos": {
+        "default": "/media/committee/814f5b0be0a50994a9378befbf5a49c5d6b68e813eeaa72c3c8d93bc69910072.webp"
+      },
+      "logo": "/media/committee/814f5b0be0a50994a9378befbf5a49c5d6b68e813eeaa72c3c8d93bc69910072.webp"
+    },
+    {
+      "id": "unisza",
+      "name": "Liga Mahasiswa Universiti Sultan Zainal Abidin",
+      "shortName": "Liga Mahasiswa UniSZA",
+      "members": [
+        {
+          "role": "Presiden",
+          "name": "'Irfan Wafiy",
+          "image": "/media/committee/c83a70c6b930b0a95cfb21f4978c7f68629bdc5b4912b558746f7d3321bdc1da.webp"
+        }
+      ],
+      "instagram": "ligamahasiswa.unisza",
+      "logos": {
+        "default": "/media/committee/73e175bb94ad071a4a4a0772da184e10e95fcba5725562c6be1a3ad2973c310e.webp"
+      },
+      "logo": "/media/committee/73e175bb94ad071a4a4a0772da184e10e95fcba5725562c6be1a3ad2973c310e.webp"
+    }
+  ],
+  "campuses": [
+    {
+      "id": "malaysia",
+      "institution": "Malaysia",
+      "name": "Liga Mahasiswa Malaysia",
+      "shortName": "Liga Mahasiswa Malaysia",
+      "principles": [
+        "Keadilan Sosial",
+        "Intelektualisme",
+        "Autonomi"
+      ],
+      "slogan": "One System, One Struggle",
+      "instagram": "ligamahasiswa.my",
+      "national": true
+    },
+    {
+      "id": "um",
+      "institution": "Universiti Malaya",
+      "name": "Liga Mahasiswa Universiti Malaya",
+      "shortName": "Liga Mahasiswa UM",
+      "principles": [
+        "Autonomi Kampus",
+        "Intelektualisme"
+      ],
+      "slogan": "Hidup Mahasiswa, Panjang Umur Perlawanan",
+      "instagram": "ligamahasiswa.um",
+      "national": false,
+      "logos": {
+        "default": "/media/committee/814f5b0be0a50994a9378befbf5a49c5d6b68e813eeaa72c3c8d93bc69910072.webp"
+      },
+      "logo": "/media/committee/814f5b0be0a50994a9378befbf5a49c5d6b68e813eeaa72c3c8d93bc69910072.webp"
+    },
+    {
+      "id": "usm",
+      "institution": "Universiti Sains Malaysia",
+      "name": "Liga Mahasiswa Universiti Sains Malaysia",
+      "shortName": "Liga Mahasiswa USM",
+      "principles": [
+        "Intelektualisme",
+        "Autonomi Mahasiswa",
+        "Mahasiswa Merakyat"
+      ],
+      "slogan": "One System, One Struggle",
+      "instagram": "ligamahasiswa.usm",
+      "national": false,
+      "logos": {
+        "default": "/media/committee/33eaa1f662f59ac805cae710fa45473ada8d1ac556d274ec4532f5cc8ddb5e21.webp"
+      },
+      "logo": "/media/committee/33eaa1f662f59ac805cae710fa45473ada8d1ac556d274ec4532f5cc8ddb5e21.webp"
+    },
+    {
+      "id": "sparc",
+      "institution": "Universiti Teknikal Malaysia Melaka",
+      "name": "Student Power And Rise of Campus Universiti Teknikal Malaysia Melaka",
+      "shortName": "SPARC UTeM",
+      "principles": [
+        "Intelektualisme",
+        "Autonomi Mahasiswa",
+        "Keadilan Sosial"
+      ],
+      "slogan": "SPARC Your Life! SPARC Your Curiosity!",
+      "instagram": "sparc.utem",
+      "national": false,
+      "logos": {
+        "black": "/media/committee/bb759e06b2e0d9affdd5436c5fa0cfd2f78bbdda3dd681f625f274df33c481e7.webp",
+        "white": "/media/committee/0be27336cad4cc456032df88b83eb7e227d32dc43378ae95b6778abca695fdeb.webp"
+      }
+    },
+    {
+      "id": "utm",
+      "institution": "Universiti Teknologi Malaysia",
+      "name": "Liga Mahasiswa Universiti Teknologi Malaysia",
+      "shortName": "Liga Mahasiswa UTM",
+      "principles": [
+        "Intelektualisme",
+        "Autonomi Mahasiswa",
+        "Keadilan Sosial"
+      ],
+      "slogan": "Universiti Milik Mahasiswa, Bukan Milik Pentadbiran",
+      "instagram": "ligamahasiswautm",
+      "national": false,
+      "logos": {
+        "default": "/media/committee/a072e8ef9c15409ff526b8e6a554ba20513f2965d627e289c21a60cd7ba1402f.webp"
+      },
+      "logo": "/media/committee/a072e8ef9c15409ff526b8e6a554ba20513f2965d627e289c21a60cd7ba1402f.webp"
+    },
+    {
+      "id": "unisza",
+      "institution": "Universiti Sultan Zainal Abidin",
+      "name": "Liga Mahasiswa Universiti Sultan Zainal Abidin",
+      "shortName": "Liga Mahasiswa UniSZA",
+      "principles": [
+        "Autonomi Mahasiswa",
+        "Keadilan Sosial",
+        "Semangat Solidariti"
+      ],
+      "slogan": "Nyalakan Api Perlawanan",
+      "instagram": "ligamahasiswa.unisza",
+      "national": false,
+      "logos": {
+        "default": "/media/committee/73e175bb94ad071a4a4a0772da184e10e95fcba5725562c6be1a3ad2973c310e.webp"
+      },
+      "logo": "/media/committee/73e175bb94ad071a4a4a0772da184e10e95fcba5725562c6be1a3ad2973c310e.webp"
+    }
+  ],
+  "backgrounds": [
+    {
+      "name": "1",
+      "image": "/media/committee/f89769590c39199eca9ff2d7bc2e172499a7ae36d495a493448fd1e8d6ecc22d.webp"
+    },
+    {
+      "name": "2",
+      "image": "/media/committee/d4e544f8ba4c45fb4601a8e8eddd56b3e8d48ae078d6660b63c394af5cefc655.webp"
+    },
+    {
+      "name": "3",
+      "image": "/media/committee/4f5d1c4bcae85cea987610e7df24b2b027a4a3ef732f163581b2b339beb200e4.webp"
+    },
+    {
+      "name": "4",
+      "image": "/media/committee/44e8bc84428e10a7adeebf00d01320bd5d668191bad62710538d3a0f33807f76.webp"
+    },
+    {
+      "name": "5",
+      "image": "/media/committee/a184f1d1d60530b6b3e51eb1a69c5028deb15238b3a623f9ce6471c3c66a53aa.webp"
+    },
+    {
+      "name": "6",
+      "image": "/media/committee/3dee0959f41c98ba6e119059cf3319458abbb1e83532e6851140b35fe0e4d745.webp"
+    },
+    {
+      "name": "7",
+      "image": "/media/committee/b8e8f33501ad0b9fc5611307ce6affe7fa85a36fd7b24b28b87aa35394d997e2.webp"
+    },
+    {
+      "name": "8",
+      "image": "/media/committee/e991d057d7c39257866a0a747765f973a99a883cb2f59c67d559968f613702da.webp"
+    },
+    {
+      "name": "9",
+      "image": "/media/committee/773eee1a6d2543b8f2c66465f08328503495b71bebab390def32e19843e94f20.webp"
+    },
+    {
+      "name": "10",
+      "image": "/media/committee/1ccc897a11b65c5df25b07afdaf5c612d7f127953bda2fa83df03282cfa42428.webp"
+    },
+    {
+      "name": "11",
+      "image": "/media/committee/5db8c847049c246c46dd6e1133f05d973210b6935f6f8c4a98eb10b50968e5f3.webp"
+    },
+    {
+      "name": "12",
+      "image": "/media/committee/1310edb3298755e8fa603c4f114340522b07f385ad728dad70cb04c4c12f3f7d.webp"
+    },
+    {
+      "name": "13",
+      "image": "/media/committee/0612c20a3c8d790a96cea5d3a14cec336b6bd25359fc95ab2c5c448f141af1ac.webp"
+    },
+    {
+      "name": "14",
+      "image": "/media/committee/afc0eb20c8c6bc286941ea2cb46974a783452b1eb704f08f273876f0eebffd17.webp"
+    },
+    {
+      "name": "15",
+      "image": "/media/committee/fda6e8c038c8c2d0378dd0384a1df028b91b72b2444ed132bf7a4a9602fb6dcf.webp"
+    },
+    {
+      "name": "16",
+      "image": "/media/committee/8b3e0c48d934ee0670837236e07cea7c68598a161ae41ac757cd43c4eae3a842.webp"
+    },
+    {
+      "name": "17",
+      "image": "/media/committee/6fd2ba715d455557d47ea197cc957c5fa7ac9ed494a1394aec1adcee0a1ac492.webp"
+    },
+    {
+      "name": "18",
+      "image": "/media/committee/3a7b7c23db2abb0a541bb0f818b0dd387248da6ead9e881a8f83724a6949a05d.webp"
+    },
+    {
+      "name": "19",
+      "image": "/media/committee/ae96fbf06cd9e412addd122f8b531149ca8ed0d293c7aa76cd650bdf9ca46571.webp"
+    },
+    {
+      "name": "20",
+      "image": "/media/committee/f097ba387430f08f0301d3802f9e98e691188616c16d7134d33ee364d00813bb.webp"
+    },
+    {
+      "name": "21",
+      "image": "/media/committee/c33ff080af2894631e13629f1a243c81c1411101cb0c7f3603fa61c899e68146.webp"
+    },
+    {
+      "name": "22",
+      "image": "/media/committee/d10ae410113b9a90afbc42d94662dd0e8052ef7cf7a5469fb289988d9fea8a78.webp"
+    }
+  ],
+  "nationalLogos": {
+    "black": "/media/committee/f67714831cbb6b7b833fecae028c8010815760ab03ccf0d316858243b8acd27d.webp",
+    "white": "/media/committee/6b183ac91097e779f4014b768ff2bbf7075898ff9c6e77b6e7a20cbb894b4b22.webp"
+  }
+}

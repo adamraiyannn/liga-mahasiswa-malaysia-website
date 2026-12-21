@@ -1,0 +1,605 @@
+{
+  "version": 1,
+  "sheets": {
+    "/utama": [
+      {
+        "expectedMalay": {
+          "SEKSYEN": "Pengenalan",
+          "TAJUK": "Apa itu Liga",
+          "PENERANGAN": "Liga Mahasiswa ialah sebuah gerakan mahasiswa yang membawa arus perubahan. Kami adalah gerakan non-partisan."
+        },
+        "english": {
+          "SECTION": "Introduction",
+          "TITLE": "What is Liga",
+          "DESCRIPTION": "Liga Mahasiswa is a student movement working towards change. We are a non-partisan movement."
+        }
+      },
+      {
+        "expectedMalay": {
+          "SEKSYEN": "Slogan",
+          "TAJUK": "“One System, One Struggle.”",
+          "PENERANGAN": "Dalam satu jaringan mahasiswa, kita berkongsi prinsip dan bergerak bersama untuk keadilan sosial, intelektualisme dan autonomi mahasiswa."
+        },
+        "english": {
+          "SECTION": "Slogan",
+          "TITLE": "“One System, One Struggle.”",
+          "DESCRIPTION": "As one student network, we share principles and work together for social justice, intellectualism and student autonomy."
+        }
+      },
+      {
+        "expectedMalay": {
+          "SEKSYEN": "Teras",
+          "TAJUK": "Teras Perjuangan Kami.",
+          "PENERANGAN": ""
+        },
+        "english": {
+          "SECTION": "Principles",
+          "TITLE": "Our Core Principles.",
+          "DESCRIPTION": ""
+        }
+      },
+      {
+        "expectedMalay": {
+          "SEKSYEN": "Aksi",
+          "TAJUK": "Aksi Liga.",
+          "PENERANGAN": ""
+        },
+        "english": {
+          "SECTION": "Activities",
+          "TITLE": "Liga in Action.",
+          "DESCRIPTION": ""
+        }
+      },
+      {
+        "expectedMalay": {
+          "SEKSYEN": "Ahli",
+          "TAJUK": "Ahli Liga",
+          "PENERANGAN": "Ahli berdaftar"
+        },
+        "english": {
+          "SECTION": "Members",
+          "TITLE": "Liga Members",
+          "DESCRIPTION": "Registered members"
+        }
+      },
+      {
+        "expectedMalay": {
+          "SEKSYEN": "Jawatankuasa",
+          "TAJUK": "Jawatankuasa Kebangsaan Liga.",
+          "PENERANGAN": ""
+        },
+        "english": {
+          "SECTION": "Committee",
+          "TITLE": "Liga National Committee.",
+          "DESCRIPTION": ""
+        }
+      },
+      {
+        "expectedMalay": {
+          "SEKSYEN": "Kampus",
+          "TAJUK": "Kampus Liga.",
+          "PENERANGAN": ""
+        },
+        "english": {
+          "SECTION": "Campuses",
+          "TITLE": "Liga Campuses.",
+          "DESCRIPTION": ""
+        }
+      },
+      {
+        "expectedMalay": {
+          "SEKSYEN": "Media",
+          "TAJUK": "Media Liga.",
+          "PENERANGAN": ""
+        },
+        "english": {
+          "SECTION": "Media",
+          "TITLE": "Liga Media.",
+          "DESCRIPTION": ""
+        }
+      },
+      {
+        "expectedMalay": {
+          "SEKSYEN": "Daftar",
+          "TAJUK": "Sertai Perjuangan!",
+          "PENERANGAN": ""
+        },
+        "english": {
+          "SECTION": "Join",
+          "TITLE": "Join the Movement!",
+          "DESCRIPTION": ""
+        }
+      }
+    ],
+    "/sejarah": [
+      {
+        "expectedMalay": {
+          "TAJUK": "",
+          "PENERANGAN": "Hakikatnya, kebanyakan gerakan mahasiswa terafiliasi, disokong, dan didanai oleh parti politik nasional.\n\nLiga Mahasiswa wujud sebagai antitesis kepada keadaan ini."
+        },
+        "english": {
+          "TITLE": "",
+          "DESCRIPTION": "In reality, most student movements are affiliated with, supported by, and funded by national political parties.\n\nLiga Mahasiswa exists as an antithesis to this situation."
+        }
+      },
+      {
+        "expectedMalay": {
+          "TAJUK": "Mahasiswa Pasca-2018",
+          "PENERANGAN": "Pasca pergolakan politik di Malaysia pada 2018 hingga 2022, dinamika gerakan mahasiswa di Semenanjung semakin lemah.\n\nKeadaan ini menyebabkan kehilangan suara mahasiswa dalam gerakan rakyat.\n\nKebanyakan gerakan mahasiswa mula menumpukan kepada pilihan raya kampus sahaja."
+        },
+        "english": {
+          "TITLE": "Students After 2018",
+          "DESCRIPTION": "Following the political upheaval in Malaysia from 2018 to 2022, student movements in Peninsular Malaysia grew weaker.\n\nThis diminished the student voice within popular movements.\n\nMost student movements began to focus solely on campus elections."
+        }
+      },
+      {
+        "expectedMalay": {
+          "TAJUK": "Penubuhan Liga Mahasiswa",
+          "PENERANGAN": "Liga Mahasiswa ditubuhkan pada 27 Januari 2025 di Wisma Tani, Putrajaya ketika demonstrasi petani bersama PeSAWAH yang menuntut kenaikan harga lantai padi.\n\nPada mulanya, Liga Mahasiswa mula bertapak di Universiti Malaya dan diasaskan oleh 'Alyaah Hani dan Ahsanul Akmal."
+        },
+        "english": {
+          "TITLE": "The Founding of Liga Mahasiswa",
+          "DESCRIPTION": "Liga Mahasiswa was founded on 27 January 2025 at Wisma Tani, Putrajaya, during a farmers' demonstration alongside PeSAWAH demanding an increase in the floor price of paddy.\n\nLiga Mahasiswa first took root at Universiti Malaya and was founded by 'Alyaah Hani and Ahsanul Akmal."
+        }
+      },
+      {
+        "expectedMalay": {
+          "TAJUK": "Sembang Pacak Pertama",
+          "PENERANGAN": "Liga Mahasiswa dibina atas semangat intelektualisme.\n\nMenyedari bahawa kebebasan akademik di kampus tidak terjamin, Liga memulakan inisiatif Sembang Pacak yang pertama pada 17 April 2025 sebagai ruang diskusi mahasiswa.\n\nInisiatif ini kemudiannya diperluaskan ke UniSZA dan USM.\n\nRuang ini menjadi wadah kepada mahasiswa untuk membincangkan isu negara dan membudayakan intelektualisme dalam kalangan mahasiswa di kampus."
+        },
+        "english": {
+          "TITLE": "The First Sembang Pacak",
+          "DESCRIPTION": "Liga Mahasiswa is built on the spirit of intellectualism.\n\nRecognising that academic freedom on campus is not guaranteed, Liga launched the first Sembang Pacak on 17 April 2025 as a space for student discussion.\n\nThe initiative later expanded to UniSZA and USM.\n\nIt gives students a platform to discuss national issues and nurture a culture of intellectualism on campus."
+        }
+      },
+      {
+        "expectedMalay": {
+          "TAJUK": "Solidariti Mahasiswa Serantau",
+          "PENERANGAN": "Dengan keyakinan terhadap kuasa solidariti, Liga banyak membina jaringan bersama organisasi masyarakat sivil dan gerakan mahasiswa di seluruh negara.\n\nLiga juga mula membina kekuatan dan berkongsi idea bersama gerakan mahasiswa dari negara lain seperti Indonesia, Thailand, Myanmar, Tunisia, Ghana, Taiwan, Filipina, dan Hong Kong."
+        },
+        "english": {
+          "TITLE": "Student Solidarity Across Borders",
+          "DESCRIPTION": "Believing in the power of solidarity, Liga has built extensive connections with civil society organisations and student movements across the country.\n\nLiga has also begun building strength and sharing ideas with student movements in other countries, including Indonesia, Thailand, Myanmar, Tunisia, Ghana, Taiwan, the Philippines, and Hong Kong."
+        }
+      },
+      {
+        "expectedMalay": {
+          "TAJUK": "Liga Mahasiswa Malaysia",
+          "PENERANGAN": "Liga Mahasiswa Malaysia ditubuhkan bagi menyatukan pergerakan di pelbagai kampus serta mengumpulkan solidariti, jaringan, dan sumber di seluruh negara berteraskan prinsip keadilan sosial, intelektualisme, dan autonomi mahasiswa.\n\nUsaha ini membawa gerakan mahasiswa keluar dari ruang kampus ke peringkat nasional."
+        },
+        "english": {
+          "TITLE": "Liga Mahasiswa Malaysia",
+          "DESCRIPTION": "Liga Mahasiswa Malaysia was established to unite movements across campuses and bring together solidarity, networks, and resources throughout the country, grounded in the principles of social justice, intellectualism, and student autonomy.\n\nThis effort takes the student movement beyond campus and onto the national stage."
+        }
+      },
+      {
+        "expectedMalay": {
+          "TAJUK": "",
+          "PENERANGAN": "Perubahan sosial tidak berlaku dalam satu garisan lurus yang tamat dalam sehari, tetapi bergerak dalam kitaran desakan dan kesabaran dari satu generasi ke generasi seterusnya.\n\nSetiap langkah digerakkan melalui usaha dan tenaga mahasiswa sendiri, maka setiap kemenangan kecil wajar dihargai sebelum melangkah ke medan seterusnya.\n\nSelagi suara rakyat dan hak mahasiswa masih perlu dipertahankan, Liga Mahasiswa akan terus berada di lapangan untuk membina perlawanan yang bebas, terbuka, dan berprinsip."
+        },
+        "english": {
+          "TITLE": "",
+          "DESCRIPTION": "Social change does not follow a straight line that ends in a single day.\n\nIt moves through cycles of pressure and patience, from one generation to the next.\n\nEvery step is driven by students' own efforts and energy, so every small victory deserves to be valued before moving to the next struggle.\n\nAs long as the people's voice and student rights need defending, Liga Mahasiswa will remain on the ground, building a resistance that is independent, open, and principled."
+        }
+      }
+    ],
+    "Elemen": [
+      {
+        "expectedMalay": {
+          "SEKSYEN": "Teras",
+          "KATEGORI": "",
+          "ELEMEN": "Keadilan Sosial",
+          "PENERANGAN": "Kami memperjuangkan hak asasi mahasiswa, menentang penindasan dan memastikan kebebasan mahasiswa yang saksama."
+        },
+        "english": {
+          "CATEGORY": "",
+          "ELEMENT": "Social Justice",
+          "DESCRIPTION": "We defend student rights, oppose oppression and uphold equal freedom for every student."
+        }
+      },
+      {
+        "expectedMalay": {
+          "SEKSYEN": "Teras",
+          "KATEGORI": "",
+          "ELEMEN": "Intelektualisme",
+          "PENERANGAN": "Berlandaskan intelektualisme, kami memperkasa mahasiswa, menyemarakkan wacana kritis dan mengambil pendirian tegas dalam setiap isu."
+        },
+        "english": {
+          "CATEGORY": "",
+          "ELEMENT": "Intellectualism",
+          "DESCRIPTION": "Grounded in intellectualism, we empower students, encourage critical discourse and take a clear stand on every issue."
+        }
+      },
+      {
+        "expectedMalay": {
+          "SEKSYEN": "Teras",
+          "KATEGORI": "",
+          "ELEMEN": "Autonomi",
+          "PENERANGAN": "Kami memperjuangkan hak bersuara, pemerkasaan dan autonomi demi memartabatkan kuasa mahasiswa di dalam serta luar kampus."
+        },
+        "english": {
+          "CATEGORY": "",
+          "ELEMENT": "Autonomy",
+          "DESCRIPTION": "We defend the right to speak, empowerment and autonomy to strengthen student voices on and beyond campus."
+        }
+      },
+      {
+        "expectedMalay": {
+          "SEKSYEN": "Aksi",
+          "KATEGORI": "Demonstrasi",
+          "ELEMEN": "Demonstrasi Petani",
+          "PENERANGAN": "Mobilisasi jalanan bersama golongan petani bagi menuntut penetapan harga siling hasil pertanian."
+        },
+        "english": {
+          "CATEGORY": "Demonstrations",
+          "ELEMENT": "Farmers' Demonstration",
+          "DESCRIPTION": "Street mobilisation alongside farmers demanding a ceiling price for agricultural produce."
+        }
+      },
+      {
+        "expectedMalay": {
+          "SEKSYEN": "Aksi",
+          "KATEGORI": "Demonstrasi",
+          "ELEMEN": "Demonstrasi Hari Pekerja",
+          "PENERANGAN": "Perarakan jalanan sempena sambutan Hari Pekerja yang membawa tuntutan pemansuhan PTPTN dan pelaksanaan pendidikan percuma."
+        },
+        "english": {
+          "CATEGORY": "Demonstrations",
+          "ELEMENT": "Workers' Day Demonstration",
+          "DESCRIPTION": "A Workers' Day march calling for the abolition of PTPTN and the implementation of free education."
+        }
+      },
+      {
+        "expectedMalay": {
+          "SEKSYEN": "Aksi",
+          "KATEGORI": "Demonstrasi",
+          "ELEMEN": "Himpunan Undur Azam Baki",
+          "PENERANGAN": "Perarakan protes waktu malam di ibu kota bagi membantah pelanjutan kontrak Ketua Pesuruhjaya SPRM."
+        },
+        "english": {
+          "CATEGORY": "Demonstrations",
+          "ELEMENT": "Undur Azam Baki Rally",
+          "DESCRIPTION": "A night-time protest march in the capital opposing the extension of the MACC Chief Commissioner’s contract."
+        }
+      },
+      {
+        "expectedMalay": {
+          "SEKSYEN": "Aksi",
+          "KATEGORI": "Demonstrasi",
+          "ELEMEN": "Gempur Rasuah Sabah",
+          "PENERANGAN": "Mobilisasi jalanan di Sabah bagi bersolidariti bersama gerakan mahasiswa tempatan dalam menentang isu korupsi dan salah guna kuasa."
+        },
+        "english": {
+          "CATEGORY": "Demonstrations",
+          "ELEMENT": "Gempur Rasuah Sabah",
+          "DESCRIPTION": "Street mobilisation in Sabah in solidarity with local student movements against corruption and abuse of power."
+        }
+      },
+      {
+        "expectedMalay": {
+          "SEKSYEN": "Aksi",
+          "KATEGORI": "Demonstrasi",
+          "ELEMEN": "Intervensi Taklimat Tatatertib HEP",
+          "PENERANGAN": "Aksi konfrontasi aman membentangkan kain rentang protes secara berdepan semasa sesi penerangan peraturan tatatertib oleh pentadbiran universiti."
+        },
+        "english": {
+          "CATEGORY": "Demonstrations",
+          "ELEMENT": "HEP Disciplinary Briefing Intervention",
+          "DESCRIPTION": "A peaceful direct action displaying a protest banner during the university administration’s briefing on disciplinary regulations."
+        }
+      },
+      {
+        "expectedMalay": {
+          "SEKSYEN": "Aksi",
+          "KATEGORI": "Demonstrasi",
+          "ELEMEN": "Himpunan Banteras Hukuman Tatatertib Terus",
+          "PENERANGAN": "Demonstrasi besar-besaran di dalam kampus sehingga ke bangunan Canseleri bagi membantah pelaksanaan perintah berkurung dan saman terus terhadap pelajar."
+        },
+        "english": {
+          "CATEGORY": "Demonstrations",
+          "ELEMENT": "Rally Against Summary Disciplinary Punishment",
+          "DESCRIPTION": "A large campus demonstration reaching the Chancellery to oppose curfews and on-the-spot fines imposed on students."
+        }
+      },
+      {
+        "expectedMalay": {
+          "SEKSYEN": "Aksi",
+          "KATEGORI": "Demonstrasi",
+          "ELEMEN": "Perhimpunan Mansuh AUKU",
+          "PENERANGAN": "Perarakan mahasiswa ke bangunan Parlimen bagi mendesak pemansuhan penuh AUKU, Akta UiTM, dan Akta IPTS."
+        },
+        "english": {
+          "CATEGORY": "Demonstrations",
+          "ELEMENT": "Mansuh AUKU Rally",
+          "DESCRIPTION": "A student march to Parliament demanding the full repeal of AUKU, the UiTM Act, and the Private Higher Educational Institutions Act."
+        }
+      },
+      {
+        "expectedMalay": {
+          "SEKSYEN": "Aksi",
+          "KATEGORI": "Kempen",
+          "ELEMEN": "Sekretariat Tangkap Mafia Korporat",
+          "PENERANGAN": "Gabungan tekanan berterusan bersama masyarakat sivil bagi mendesak pertanggungjawaban terhadap skandal korupsi elit dan institusi penguatkuasaan."
+        },
+        "english": {
+          "CATEGORY": "Campaigns",
+          "ELEMENT": "Sekretariat Tangkap Mafia Korporat",
+          "DESCRIPTION": "A sustained coalition with civil society demanding accountability for corruption scandals involving elites and enforcement institutions."
+        }
+      },
+      {
+        "expectedMalay": {
+          "SEKSYEN": "Aksi",
+          "KATEGORI": "Kempen",
+          "ELEMEN": "Kempen Pendidikan Percuma",
+          "PENERANGAN": "Usaha konsolidasi gerakan mahasiswa nasional bagi memperjuangkan pendidikan tinggi percuma sebagai hak asasi dan alat pembebasan sosial."
+        },
+        "english": {
+          "CATEGORY": "Campaigns",
+          "ELEMENT": "Free Education Campaign",
+          "DESCRIPTION": "Consolidating the national student movement to advocate free higher education as a fundamental right and a means of social liberation."
+        }
+      },
+      {
+        "expectedMalay": {
+          "SEKSYEN": "Aksi",
+          "KATEGORI": "Kempen",
+          "ELEMEN": "Kempen Mansuh AUKU",
+          "PENERANGAN": "Advokasi berterusan menuntut pemansuhan akta yang menyekat autonomi mahasiswa serta pengguguran semua prosiding tatatertib pelajar."
+        },
+        "english": {
+          "CATEGORY": "Campaigns",
+          "ELEMENT": "Mansuh AUKU Campaign",
+          "DESCRIPTION": "Ongoing advocacy to repeal laws restricting student autonomy and to drop all student disciplinary proceedings."
+        }
+      },
+      {
+        "expectedMalay": {
+          "SEKSYEN": "Aksi",
+          "KATEGORI": "Kempen",
+          "ELEMEN": "Kempen #UMBlackWave",
+          "PENERANGAN": "Gerakan solidariti mempertahankan kebebasan berpersatuan bagi melawan tindakan saman sivil universiti terhadap penggunaan nama institusi oleh gerakan pelajar."
+        },
+        "english": {
+          "CATEGORY": "Campaigns",
+          "ELEMENT": "#UMBlackWave Campaign",
+          "DESCRIPTION": "A solidarity movement defending freedom of association against the university’s civil lawsuit over student movements using the institution’s name."
+        }
+      },
+      {
+        "expectedMalay": {
+          "SEKSYEN": "Aksi",
+          "KATEGORI": "Kempen",
+          "ELEMEN": "Kempen Pilihan Raya Kampus",
+          "PENERANGAN": "Eksperimen politik kampus alternatif yang mengetengahkan pencalonan terbuka daripada seluruh masyarakat kampus tanpa pembiayaan parti politik."
+        },
+        "english": {
+          "CATEGORY": "Campaigns",
+          "ELEMENT": "Campus Election Campaign",
+          "DESCRIPTION": "An alternative campus political experiment promoting open nominations from the entire campus community without political-party funding."
+        }
+      },
+      {
+        "expectedMalay": {
+          "SEKSYEN": "Aksi",
+          "KATEGORI": "Kempen",
+          "ELEMEN": "Sekretariat Himpun",
+          "PENERANGAN": "Gabungan advokasi bersama organisasi masyarakat sivil bagi mempertahankan hak perhimpunan aman dan ruang demokrasi rakyat."
+        },
+        "english": {
+          "CATEGORY": "Campaigns",
+          "ELEMENT": "Sekretariat Himpun",
+          "DESCRIPTION": "An advocacy coalition with civil society organisations defending the right to peaceful assembly and public democratic space."
+        }
+      },
+      {
+        "expectedMalay": {
+          "SEKSYEN": "Aksi",
+          "KATEGORI": "Kempen",
+          "ELEMEN": "Kempen Hands Off NGO",
+          "PENERANGAN": "Inisiatif solidariti mempertahankan kebebasan organisasi masyarakat sivil dan rakan gerakan daripada tekanan pihak berkuasa."
+        },
+        "english": {
+          "CATEGORY": "Campaigns",
+          "ELEMENT": "Hands Off NGO Campaign",
+          "DESCRIPTION": "A solidarity initiative defending the independence of civil society organisations and fellow movements against pressure from the authorities."
+        }
+      },
+      {
+        "expectedMalay": {
+          "SEKSYEN": "Aksi",
+          "KATEGORI": "Awam",
+          "ELEMEN": "Buku Jalanan",
+          "PENERANGAN": "Pengambilalihan ruang awam di sekitar ibu kota untuk aktiviti bacaan buku percuma dan deklamasi puisi bersama masyarakat umum."
+        },
+        "english": {
+          "CATEGORY": "Public Initiatives",
+          "ELEMENT": "Buku Jalanan",
+          "DESCRIPTION": "Reclaiming public spaces around the capital for free reading activities and poetry recitals with the public."
+        }
+      },
+      {
+        "expectedMalay": {
+          "SEKSYEN": "Aksi",
+          "KATEGORI": "Awam",
+          "ELEMEN": "Watch Party \"Perhimpunan Haram\"",
+          "PENERANGAN": "Penganjuran tayangan video dan bicara terbuka di luar pintu pagar universiti sebagai protes terhadap sekatan program ilmiah di dalam kampus."
+        },
+        "english": {
+          "CATEGORY": "Public Initiatives",
+          "ELEMENT": "\"Perhimpunan Haram\" Watch Party",
+          "DESCRIPTION": "A video screening and open discussion outside the university gates, protesting restrictions on intellectual programmes on campus."
+        }
+      },
+      {
+        "expectedMalay": {
+          "SEKSYEN": "Aksi",
+          "KATEGORI": "Awam",
+          "ELEMEN": "Dapur Liga",
+          "PENERANGAN": "Inisiatif kesukarelawanan mengagihkan makanan percuma bagi menyantuni mahasiswa serta pekerja sokongan kampus dalam mendepani isu kos sara hidup."
+        },
+        "english": {
+          "CATEGORY": "Public Initiatives",
+          "ELEMENT": "Dapur Liga",
+          "DESCRIPTION": "A volunteer initiative distributing free food to support students and campus support workers facing rising living costs."
+        }
+      },
+      {
+        "expectedMalay": {
+          "SEKSYEN": "Aksi",
+          "KATEGORI": "Awam",
+          "ELEMEN": "Kenduri Plakat",
+          "PENERANGAN": "Sesi berkumpul secara terbuka bagi menghasilkan sepanduk, plakat, dan bahan kreatif bersama mahasiswa menjelang sesuatu perhimpunan."
+        },
+        "english": {
+          "CATEGORY": "Public Initiatives",
+          "ELEMENT": "Kenduri Plakat",
+          "DESCRIPTION": "An open gathering to make banners, placards, and creative materials with students ahead of a rally."
+        }
+      },
+      {
+        "expectedMalay": {
+          "SEKSYEN": "Aksi",
+          "KATEGORI": "Awam",
+          "ELEMEN": "Podcast Tak Sekolah",
+          "PENERANGAN": "Siaran audio siar santai dari ruang bas kolektif bagi mengupas isu semasa mahasiswa dan politik negara di platform media sosial."
+        },
+        "english": {
+          "CATEGORY": "Public Initiatives",
+          "ELEMENT": "Tak Sekolah Podcast",
+          "DESCRIPTION": "An informal podcast from a collective’s bus space, discussing current student issues and national politics on social media."
+        }
+      },
+      {
+        "expectedMalay": {
+          "SEKSYEN": "Aksi",
+          "KATEGORI": "Awam",
+          "ELEMEN": "Podcast Jalan Terus",
+          "PENERANGAN": "Program bual bicara kolaborasi bersama rakan masyarakat sivil bagi membincangkan perkembangan aktivisme dan isu rakyat."
+        },
+        "english": {
+          "CATEGORY": "Public Initiatives",
+          "ELEMENT": "Jalan Terus Podcast",
+          "DESCRIPTION": "A collaborative talk programme with civil society partners discussing developments in activism and issues affecting the people."
+        }
+      },
+      {
+        "expectedMalay": {
+          "SEKSYEN": "Aksi",
+          "KATEGORI": "Awam",
+          "ELEMEN": "Pesta Pemansuhan AUKU",
+          "PENERANGAN": "Acara kebudayaan terbuka yang menggabungkan pameran arkib sejarah perlawanan mahasiswa, persembahan muzik, dan jamuan lintas generasi aktivis."
+        },
+        "english": {
+          "CATEGORY": "Public Initiatives",
+          "ELEMENT": "AUKU Abolition Festival",
+          "DESCRIPTION": "An open cultural event combining an archival exhibition of student resistance, musical performances, and a meal bringing together generations of activists."
+        }
+      },
+      {
+        "expectedMalay": {
+          "SEKSYEN": "Aksi",
+          "KATEGORI": "Intelektualisme",
+          "ELEMEN": "Sembang Pacak",
+          "PENERANGAN": "Pentas diskusi terbuka di ruang kampus yang mempertemukan pelbagai aliran organisasi pelajar bagi membahaskan isu kampus dan rakyat secara bersemuka."
+        },
+        "english": {
+          "CATEGORY": "Intellectualism",
+          "ELEMENT": "Sembang Pacak",
+          "DESCRIPTION": "An open campus discussion platform bringing together different student organisations to debate campus and public issues face to face."
+        }
+      },
+      {
+        "expectedMalay": {
+          "SEKSYEN": "Aksi",
+          "KATEGORI": "Intelektualisme",
+          "ELEMEN": "Teratak Aktivisme",
+          "PENERANGAN": "Bengkel pengkaderan asas bagi mendedahkan mahasiswa kepada sejarah kuasa pelajar, demokrasi, dan kerangka analisis sosial."
+        },
+        "english": {
+          "CATEGORY": "Intellectualism",
+          "ELEMENT": "Teratak Aktivisme",
+          "DESCRIPTION": "An introductory activist training workshop introducing students to the history of student power, democracy, and frameworks for social analysis."
+        }
+      },
+      {
+        "expectedMalay": {
+          "SEKSYEN": "Aksi",
+          "KATEGORI": "Intelektualisme",
+          "ELEMEN": "Konferensi Perlawanan",
+          "PENERANGAN": "Diskusi intelektual rentas negara bersama gerakan mahasiswa serantau bagi bertukar strategi mobilisasi dan pengorganisasian massa."
+        },
+        "english": {
+          "CATEGORY": "Intellectualism",
+          "ELEMENT": "Resistance Conference",
+          "DESCRIPTION": "A cross-border intellectual discussion with regional student movements exchanging strategies for mobilisation and mass organising."
+        }
+      },
+      {
+        "expectedMalay": {
+          "SEKSYEN": "Aksi",
+          "KATEGORI": "Intelektualisme",
+          "ELEMEN": "Diskusi Debat PTPTN",
+          "PENERANGAN": "Sesi tayangan dan bedah hujah wacana dasar bagi merangka falsafah serta pelan pelaksanaan pendidikan tinggi percuma."
+        },
+        "english": {
+          "CATEGORY": "Intellectualism",
+          "ELEMENT": "PTPTN Debate Discussion",
+          "DESCRIPTION": "A screening and analysis of policy debate arguments to develop the philosophy and implementation plan for free higher education."
+        }
+      },
+      {
+        "expectedMalay": {
+          "SEKSYEN": "Aksi",
+          "KATEGORI": "Intelektualisme",
+          "ELEMEN": "Debat Terbuka Silang Bicara",
+          "PENERANGAN": "Pertembungan wacana terbuka bersama figura politik arus perdana bagi mempertahankan peranan mahasiswa sebagai jurubicara rakyat."
+        },
+        "english": {
+          "CATEGORY": "Intellectualism",
+          "ELEMENT": "Silang Bicara Open Debate",
+          "DESCRIPTION": "An open debate with mainstream political figures defending students’ role as a voice for the people."
+        }
+      },
+      {
+        "expectedMalay": {
+          "SEKSYEN": "Aksi",
+          "KATEGORI": "Intelektualisme",
+          "ELEMEN": "Meja Bulat Mahasiswa",
+          "PENERANGAN": "Forum perbincangan dasar yang menghimpunkan wakil gerakan pelajar bagi merangka hala tuju reformasi institusi pengajian tinggi negara."
+        },
+        "english": {
+          "CATEGORY": "Intellectualism",
+          "ELEMENT": "Student Roundtable",
+          "DESCRIPTION": "A policy discussion forum bringing together student movement representatives to chart reforms for the country’s higher education institutions."
+        }
+      },
+      {
+        "expectedMalay": {
+          "SEKSYEN": "Aksi",
+          "KATEGORI": "Intelektualisme",
+          "ELEMEN": "Kongres Mahasiswa",
+          "PENERANGAN": "Persidangan perbahasan usul berformatkan parlimen khusus buat gerakan pelajar seluruh negara bagi meluluskan tuntutan autonomi dan reformasi pendidikan."
+        },
+        "english": {
+          "CATEGORY": "Intellectualism",
+          "ELEMENT": "Student Congress",
+          "DESCRIPTION": "A parliamentary-style congress for student movements nationwide to debate and approve demands for autonomy and education reform."
+        }
+      },
+      {
+        "expectedMalay": {
+          "SEKSYEN": "Aksi",
+          "KATEGORI": "Intelektualisme",
+          "ELEMEN": "Kongres Anak Muda",
+          "PENERANGAN": "Persidangan alternatif berskala nasional yang menghimpunkan organisasi belia dan mahasiswa bagi menggubal resolusi tuntutan rakyat di luar kerangka arus perdana."
+        },
+        "english": {
+          "CATEGORY": "Intellectualism",
+          "ELEMENT": "Youth Congress",
+          "DESCRIPTION": "An alternative national congress bringing together youth and student organisations to formulate resolutions on public demands outside mainstream frameworks."
+        }
+      }
+    ]
+  }
+}

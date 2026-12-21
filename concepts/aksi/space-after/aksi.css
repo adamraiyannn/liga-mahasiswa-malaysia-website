@@ -1,0 +1,36 @@
+/* One quiet reading composition. All slides share a grid cell so the tallest
+   description sets the stage height, without fixed clipping or layout jumps. */
+.landing-page #aksi{--chapter-photo:url('/media/movement/landing-aksi.webp');width:100%;max-width:none;min-height:100svh;padding:calc(var(--header-height) + 48px) max(var(--gutter),calc((100vw - 1480px)/2 + var(--gutter))) 64px;display:flex;flex-direction:column;justify-content:center;align-items:center;scroll-snap-stop:normal;overflow:visible}
+.landing-page main>#aksi::before{display:none;mask-image:var(--section-image-fade)}
+.aksi-backgrounds{position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:var(--section-image-opacity);mask-image:var(--section-image-fade)}
+.aksi-background{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1);opacity:0;transition:opacity 600ms var(--ease)}
+.aksi-background.is-current{opacity:1}
+@media(prefers-reduced-motion:reduce){.aksi-background{transition:none}}
+#aksi>h2{align-self:stretch;font-size:var(--section-title);line-height:1.12;letter-spacing:-.04em;margin:0 0 40px}
+.aksi-carousel{width:min(100%,1000px);min-width:0;display:grid;grid-template-columns:48px minmax(0,1fr) 48px;column-gap:clamp(16px,4vw,48px);align-items:center}
+.aksi-stage{display:grid;text-align:center;grid-column:2;grid-row:1;touch-action:pan-y pinch-zoom;cursor:grab;user-select:none}
+.aksi-stage.is-dragging{cursor:grabbing}
+.aksi-slide{grid-area:1/1;align-self:center;visibility:hidden;pointer-events:none;min-width:0}
+.aksi-slide.is-current{visibility:visible;pointer-events:auto}
+.aksi-slide h3{font-size:clamp(28px,3vw,40px);line-height:1.2;letter-spacing:-.03em;font-weight:500;text-wrap:balance;margin:0}
+.aksi-category{font-size:16px;line-height:1.5;color:var(--muted);margin:0 0 16px}
+.aksi-description{font-size:20px;line-height:1.7;max-width:62ch;margin:32px auto 0;overflow-wrap:break-word;text-wrap:pretty}
+.aksi-carousel>button{display:grid;place-items:center;width:48px;height:48px;color:var(--muted);grid-row:1;border-radius:4px}
+.aksi-carousel>[data-aksi-prev]{grid-column:1}
+.aksi-carousel>[data-aksi-next]{grid-column:3}
+.aksi-carousel>button:hover{color:var(--page-fg)}
+.aksi-carousel>button:active{transform:scale(.97)}
+.aksi-carousel>button svg{width:26px;height:26px}
+#aksi :is(button,.aksi-carousel):focus-visible{outline:2px solid var(--page-fg);outline-offset:4px}
+@media(max-width:700px){
+  .landing-page #aksi{padding-top:calc(var(--header-height) + 32px);padding-bottom:48px}
+  #aksi>h2{margin-bottom:32px}
+  .aksi-carousel{grid-template-columns:44px minmax(0,1fr) 44px;column-gap:4px}
+  .aksi-carousel>button{width:44px;height:48px}
+  .aksi-slide h3{font-size:24px;overflow-wrap:break-word}
+  .aksi-category{font-size:14px;margin-bottom:16px}
+  .aksi-description{font-size:16px;line-height:1.65;margin-top:24px}
+}
+@media(max-height:600px) and (min-width:701px){
+  #aksi>h2{margin-bottom:32px}
+}

@@ -1,0 +1,210 @@
+/* Chapter landings extend Liga's existing America / Exposure identity. */
+.chapter-page .route-main{width:100%;max-width:none;padding:0}
+.chapter-page .route-main::before{display:none}
+.chapter-landing{--chapter-space:clamp(64px,8vw,120px)}
+.chapter-landing h2{font-size:clamp(32px,4vw,56px);line-height:1.12;letter-spacing:-.035em;text-wrap:balance}
+.chapter-landing h2 em,.chapter-title em{font-family:Exposure,Georgia,serif;font-style:italic;font-weight:400}
+.chapter-hero{padding-block:calc(var(--header-height) + 36px) 0}
+.chapter-hero .chapter-back{margin-bottom:36px;font-size:14px;color:var(--muted)}
+.chapter-hero-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(40px,7vw,112px);align-items:center}
+.chapter-page .chapter-title{font-size:clamp(46px,5.4vw,78px);line-height:1.02;letter-spacing:-.04em;margin:0;max-width:100%}
+.chapter-title em{display:block;font-size:1.35em;line-height:1.05;margin-block:8px 24px}
+.chapter-campus{font-size:clamp(17px,1.5vw,22px);line-height:1.4;max-width:34ch}
+.chapter-introduction{font-size:17px;color:var(--muted);margin-top:16px}
+.chapter-actions{display:flex;align-items:center;flex-wrap:wrap;gap:16px 24px;margin-top:32px}
+.chapter-actions .control-link{font-size:15px;overflow-wrap:anywhere}
+.chapter-hero-figure{min-width:0}
+.chapter-photo{position:relative;aspect-ratio:5/4;isolation:isolate;overflow:hidden;background:var(--surface)}
+.chapter-photo>img{height:100%;width:100%;object-fit:cover;filter:grayscale(1) brightness(.7)}
+.chapter-photo::after{content:'';position:absolute;inset:0;z-index:0;background:linear-gradient(transparent 45%,rgb(0 0 0/.55));pointer-events:none}
+.chapter-mark{position:absolute;bottom:24px;right:24px;z-index:1;width:clamp(72px,8vw,120px);aspect-ratio:1;display:grid;place-items:center;transform:rotate(-7deg)}
+.chapter-mark img{width:100%;height:100%;object-fit:contain;filter:none}
+.chapter-mark>span{color:#fff;font:900 clamp(20px,3vw,34px)/1.05 Gotham Black,Arial,sans-serif;letter-spacing:-.035em;text-align:center}
+.chapter-hero-figure figcaption{font-size:12px;line-height:1.5;color:var(--muted);margin-top:10px}
+.chapter-local-nav{display:flex;align-items:center;gap:clamp(24px,5vw,80px);flex-wrap:wrap;position:relative;margin-top:48px;padding-block:24px}
+.chapter-local-nav::before,.chapter-principle-row::before,.chapter-network::before{content:'';position:absolute;inset:0 0 auto;height:1px;background:linear-gradient(90deg,transparent,var(--rule) 8%,var(--rule) 92%,transparent)}
+.chapter-local-nav a{font-size:15px;color:var(--muted);min-height:44px;display:flex;align-items:center}
+.chapter-local-nav a:hover{color:var(--page-fg)}
+.chapter-about{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(40px,10vw,160px);padding-block:var(--chapter-space)}
+.chapter-about>h2{max-width:12ch}
+.chapter-about p{font-size:18px;line-height:1.7;color:var(--muted);max-width:58ch}
+.chapter-about p+p{margin-top:20px}
+.chapter-about .chapter-lead{font-size:clamp(22px,2.3vw,30px);line-height:1.45;letter-spacing:-.02em;color:var(--page-fg);margin-bottom:32px}
+.chapter-principles{padding-block:32px var(--chapter-space)}
+.chapter-principles>h2{margin-bottom:40px}
+.chapter-principle-row{position:relative;display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(40px,10vw,160px);padding-block:32px}
+.chapter-principle-row h3{font-size:clamp(26px,3vw,40px);line-height:1.2;letter-spacing:-.035em}
+.chapter-principle-row p{font-size:18px;line-height:1.7;color:var(--muted);max-width:58ch}
+.chapter-team{padding-block:32px var(--chapter-space)}
+.chapter-section-heading{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(40px,10vw,160px);align-items:end;margin-bottom:40px}
+.chapter-section-heading p{font-size:16px;line-height:1.6;max-width:40ch;color:var(--muted)}
+.chapter-team .portrait-cut{aspect-ratio:auto;height:clamp(240px,29vw,380px)}
+.chapter-team .person-caption>strong{font-family:Arial,Helvetica,sans-serif;font-weight:700}
+.chapter-contact{position:relative;isolation:isolate;display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,7vw,100px);align-items:center;padding-block:var(--chapter-space)}
+.chapter-contact::before{content:'';position:absolute;inset:0 auto 0 calc(50% - 50vw);width:100vw;z-index:-1;background:url('/media/movement/himpunan.webp') center 55%/cover;opacity:var(--section-image-opacity);filter:grayscale(1);mask-image:var(--section-image-fade)}
+/* The page wash already supplies this section's photograph; don't stack two. */
+body.chapter-page .chapter-contact::before{display:none}
+.chapter-contact h2{max-width:12ch;font-size:clamp(40px,5.5vw,76px)}
+.chapter-contact p{margin-top:24px;color:var(--muted);font-size:18px;line-height:1.65;max-width:40ch}
+.chapter-contact-actions{display:flex;align-items:flex-start;flex-direction:column;gap:24px;justify-self:center}
+.chapter-contact-actions .control-link{font-size:18px;overflow-wrap:anywhere}
+.chapter-network{position:relative;display:flex;align-items:center;justify-content:space-between;gap:24px;padding-block:32px 56px}
+.chapter-network>p{color:var(--muted);font-size:15px}
+.chapter-network>div{display:flex;flex-wrap:wrap;gap:12px 32px}
+.chapter-network .control-link{font-size:16px;min-height:44px}
+.chapter-landing section[id]{scroll-margin-top:calc(var(--header-height) + 24px)}
+@media(max-width:900px){
+  .chapter-hero-grid{gap:32px;grid-template-columns:1fr 1fr}
+  .chapter-page .chapter-title{font-size:48px}
+  .chapter-photo{aspect-ratio:4/5}
+  .chapter-about,.chapter-principle-row,.chapter-section-heading{gap:40px}
+  .chapter-actions{align-items:flex-start;flex-direction:column;gap:16px}
+  .chapter-local-nav{gap:12px 32px}
+}
+@media(max-width:650px){
+  .chapter-landing{--chapter-space:64px}
+  .chapter-hero{padding-top:calc(var(--header-height) + 24px)}
+  .chapter-hero .chapter-back{margin-bottom:28px}
+  .chapter-hero-grid{grid-template-columns:1fr;gap:36px}
+  .chapter-page .chapter-title{font-size:clamp(42px,11vw,64px)}
+  .chapter-title em{font-size:1.45em;margin-block:4px 20px}
+  .chapter-introduction{font-size:16px;margin-top:12px}
+  .chapter-campus{font-size:18px}
+  .chapter-actions{margin-top:24px;flex-direction:row;align-items:center;gap:16px 20px}
+  .chapter-photo{aspect-ratio:4/3}
+  .chapter-mark{width:76px;bottom:20px;right:20px}
+  .chapter-local-nav{display:grid;grid-template-columns:1fr 1fr;margin-top:28px;padding-block:16px;gap:0 20px}
+  .chapter-local-nav a{font-size:14px}
+  .chapter-about,.chapter-principle-row,.chapter-section-heading,.chapter-contact{grid-template-columns:1fr;gap:24px}
+  .chapter-about>h2{max-width:16ch}
+  .chapter-about .chapter-lead{font-size:23px;margin-bottom:24px}
+  .chapter-about p,.chapter-principle-row p{font-size:16px;line-height:1.7}
+  .chapter-principles>h2{margin-bottom:28px}
+  .chapter-principle-row{gap:14px;padding-block:28px}
+  .chapter-principle-row h3{font-size:28px}
+  .chapter-section-heading{gap:16px;margin-bottom:28px}
+  .chapter-section-heading p{font-size:16px}
+  .chapter-team .committee-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 16px}
+  .chapter-team .portrait-cut{height:auto;aspect-ratio:3/4}
+  .chapter-team .person-strip:nth-child(even){margin-top:24px}
+  .chapter-team .person-caption>strong{font-size:20px}
+  .chapter-contact h2{font-size:48px}
+  .chapter-contact p,.chapter-contact-actions .control-link{font-size:16px}
+  .chapter-contact-actions{justify-self:start;gap:20px}
+  .chapter-network{align-items:flex-start;flex-direction:column;gap:16px;padding-block:24px 40px}
+  .chapter-network>div{gap:4px 24px}
+}
+
+/* USM: a cinematic, centred opening and a compact editorial team directory. */
+.chapter-cinematic{position:relative;isolation:isolate;display:grid;min-height:590px;overflow:hidden;background:#111}
+.chapter-cinematic>.chapter-hero-figure,.chapter-cinematic>.chapter-hero-copy{grid-area:1/1}
+.chapter-cinematic>.chapter-hero-figure{position:absolute;inset:0;height:100%}
+.chapter-cinematic .chapter-photo{height:100%;aspect-ratio:auto}
+.chapter-cinematic .chapter-photo>img{filter:grayscale(1) brightness(.32)}
+.chapter-cinematic .chapter-mark{top:24px;bottom:auto;width:88px}
+.chapter-cinematic figcaption{position:absolute;bottom:16px;left:24px;color:#ddd;font-size:13px}
+.chapter-cinematic>.chapter-hero-copy{z-index:2;align-self:center;justify-self:center;text-align:center;padding:72px 40px;max-width:760px;color:#fff}
+.chapter-cinematic .chapter-campus{max-width:none}
+.chapter-cinematic .chapter-introduction{color:#d1d1d1}
+.chapter-cinematic .chapter-actions{justify-content:center;align-items:center}
+.chapter-cinematic .control-primary{background:#fff;color:#111}
+.chapter-landing[data-layout="usm"] .chapter-about{display:block;max-width:900px;text-align:center}
+.chapter-landing[data-layout="usm"] .chapter-about>h2{max-width:none;margin-bottom:32px}
+.chapter-landing[data-layout="usm"] .chapter-about p{margin-inline:auto}
+.chapter-landing[data-layout="usm"] .chapter-principles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 40px}
+.chapter-landing[data-layout="usm"] .chapter-principles>h2{grid-column:1/-1}
+.chapter-landing[data-layout="usm"] .chapter-principle-row{display:block;padding-top:28px}
+.chapter-landing[data-layout="usm"] .chapter-principle-row h3{font-size:28px;margin-bottom:20px}
+.chapter-landing[data-layout="usm"] .chapter-team{display:grid;grid-template-columns:1fr 1.65fr;gap:64px;align-items:start}
+.chapter-landing[data-layout="usm"] .chapter-section-heading{display:block;position:sticky;top:calc(var(--header-height) + 36px)}
+.chapter-landing[data-layout="usm"] .chapter-section-heading p{margin-top:24px}
+.chapter-landing[data-layout="usm"] .committee-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
+
+/* UTM: a typographic masthead, panoramic archive, and native disclosure list. */
+.chapter-technical-poster>.chapter-hero-copy{display:grid;grid-template-columns:1.2fr 1fr;gap:12px 64px;align-items:center;padding-block:16px 40px}
+.chapter-technical-poster .chapter-title{grid-column:1;grid-row:1/4}
+.chapter-technical-poster .chapter-campus{grid-column:2;grid-row:1}
+.chapter-technical-poster .chapter-introduction{grid-column:2;grid-row:2;margin:0}
+.chapter-technical-poster .chapter-actions{grid-column:2;grid-row:3;margin-top:16px}
+.chapter-technical-poster .chapter-photo{aspect-ratio:3.2/1}
+.chapter-technical-poster .chapter-mark{width:88px}
+.chapter-principle-disclosure{position:relative;border-top:1px solid var(--rule);padding:28px 0}
+.chapter-principle-disclosure summary{display:flex;align-items:center;justify-content:space-between;gap:24px;cursor:pointer;list-style:none;min-height:44px}
+.chapter-principle-disclosure summary::-webkit-details-marker{display:none}
+.chapter-principle-disclosure summary h3{font-size:clamp(28px,3vw,42px);letter-spacing:-.03em}
+.chapter-principle-disclosure summary svg{flex:none}
+.chapter-principle-disclosure[open] summary svg{transform:rotate(45deg)}
+.chapter-principle-disclosure p{font-size:18px;line-height:1.7;max-width:60ch;color:var(--muted);margin:24px 0 0 auto}
+.chapter-principle-disclosure summary:focus-visible{outline:2px solid var(--page-fg);outline-offset:6px}
+.chapter-landing[data-layout="utm"] .chapter-about{grid-template-columns:1.3fr 1fr;gap:64px}
+.chapter-landing[data-layout="utm"] .chapter-about>h2{font-size:clamp(40px,5vw,68px)}
+
+/* UniSZA: image-first, offset print-poster composition and centred principles. */
+.chapter-image-first{grid-template-columns:1fr 1.1fr}
+.chapter-image-first .chapter-photo{aspect-ratio:3/4}
+.chapter-image-first .chapter-hero-copy{padding-top:40px}
+.chapter-landing[data-layout="unisza"] .chapter-team{padding-top:0}
+.chapter-landing[data-layout="unisza"] .chapter-principles{max-width:1000px;text-align:center}
+.chapter-landing[data-layout="unisza"] .chapter-principles>h2{max-width:16ch;margin-inline:auto}
+.chapter-landing[data-layout="unisza"] .chapter-principle-row{display:block;padding-block:40px}
+.chapter-landing[data-layout="unisza"] .chapter-principle-row h3{margin-bottom:20px;font-family:Exposure,Georgia,serif;font-style:italic;font-size:42px}
+.chapter-landing[data-layout="unisza"] .chapter-principle-row p{margin-inline:auto}
+.chapter-landing[data-layout="unisza"] .chapter-contact{grid-template-columns:1.4fr 1fr}
+
+/* SPARC: full-width nameplate above an asymmetric student-poster spread. */
+.chapter-student-poster{display:grid;grid-template-columns:1.6fr 1fr;gap:36px 48px;align-items:center}
+.chapter-student-poster>.chapter-title{grid-column:1/-1;display:flex;align-items:baseline;flex-wrap:wrap;gap:12px 32px;font-family:Gotham Black,Arial,sans-serif;font-weight:900;font-size:clamp(64px,10vw,132px);letter-spacing:-.055em;line-height:1}
+.chapter-student-poster>.chapter-title em{display:inline;font-size:.72em;margin:0;font-weight:400;letter-spacing:-.035em}
+.chapter-student-poster .chapter-photo{aspect-ratio:1.7/1}
+.chapter-student-poster .chapter-mark{display:none}
+.chapter-student-poster .chapter-hero-copy{max-width:36ch}
+.chapter-student-poster .chapter-actions{flex-direction:column;align-items:flex-start}
+.chapter-landing[data-layout="sparc"] .chapter-principle-row{grid-template-columns:1.2fr 1fr;gap:48px}
+.chapter-landing[data-layout="sparc"] .chapter-principle-row h3{font-size:clamp(32px,4.6vw,62px);letter-spacing:-.04em}
+.chapter-landing[data-layout="sparc"] .chapter-about{grid-template-columns:1fr 1.6fr;gap:72px}
+.chapter-landing[data-layout="sparc"] .chapter-contact{display:block;text-align:center}
+.chapter-landing[data-layout="sparc"] .chapter-contact h2,.chapter-landing[data-layout="sparc"] .chapter-contact p{max-width:none}
+.chapter-landing[data-layout="sparc"] .chapter-contact p{max-width:60ch;margin-inline:auto}
+.chapter-landing[data-layout="sparc"] .chapter-contact-actions{flex-direction:row;align-items:center;justify-content:center;flex-wrap:wrap;margin-top:32px}
+@media(max-width:900px){
+  .chapter-landing[data-layout="usm"] .chapter-principles{gap:24px}
+  .chapter-landing[data-layout="usm"] .chapter-principle-row h3{font-size:24px}
+  .chapter-landing[data-layout="usm"] .chapter-team{gap:32px}
+  .chapter-technical-poster>.chapter-hero-copy{gap:12px 32px}
+  .chapter-image-first .chapter-hero-copy{padding-top:0}
+  .chapter-student-poster{gap:28px;grid-template-columns:1.2fr 1fr}
+}
+@media(max-width:650px){
+  .chapter-cinematic{min-height:530px}
+  .chapter-cinematic>.chapter-hero-copy{padding:88px 20px 64px}
+  .chapter-cinematic .chapter-mark{width:60px;top:16px;right:16px}
+  .chapter-cinematic .chapter-actions{flex-direction:column;gap:16px}
+  .chapter-cinematic figcaption{font-size:13px;left:16px;bottom:12px}
+  .chapter-landing[data-layout="usm"] .chapter-principles,.chapter-landing[data-layout="usm"] .chapter-team{display:block;text-align:left}
+  .chapter-landing[data-layout="usm"] .chapter-about{text-align:left}
+  .chapter-landing[data-layout="usm"] .chapter-about>h2{margin-bottom:24px}
+  .chapter-landing[data-layout="usm"] .chapter-section-heading{position:static}
+  .chapter-landing[data-layout="usm"] .chapter-principle-row h3{font-size:28px}
+  .chapter-technical-poster>.chapter-hero-copy{display:block;padding-block:0 28px}
+  .chapter-technical-poster .chapter-campus{margin-top:24px}
+  .chapter-technical-poster .chapter-introduction{margin-top:12px}
+  .chapter-technical-poster .chapter-actions{margin-top:24px}
+  .chapter-technical-poster .chapter-photo{aspect-ratio:1.8/1}
+  .chapter-technical-poster .chapter-mark{width:60px;right:16px;bottom:16px}
+  .chapter-landing[data-layout="utm"] .chapter-about,.chapter-landing[data-layout="sparc"] .chapter-about{grid-template-columns:1fr;gap:24px}
+  .chapter-principle-disclosure{padding-block:24px}
+  .chapter-principle-disclosure summary h3{font-size:28px}
+  .chapter-principle-disclosure p{font-size:16px;margin-top:20px}
+  .chapter-image-first{grid-template-columns:1fr}
+  .chapter-image-first .chapter-photo{aspect-ratio:4/3}
+  .chapter-landing[data-layout="unisza"] .chapter-contact{grid-template-columns:1fr}
+  .chapter-landing[data-layout="unisza"] .chapter-principle-row{padding-block:28px}
+  .chapter-landing[data-layout="unisza"] .chapter-principle-row h3{font-size:36px}
+  .chapter-student-poster{grid-template-columns:1fr;gap:28px}
+  .chapter-student-poster>.chapter-title{font-size:clamp(50px,16vw,88px);gap:8px 20px}
+  .chapter-student-poster .chapter-photo{aspect-ratio:1.6/1}
+  .chapter-student-poster .chapter-actions{flex-direction:row;align-items:center}
+  .chapter-landing[data-layout="sparc"] .chapter-principle-row{grid-template-columns:1fr;gap:16px}
+  .chapter-landing[data-layout="sparc"] .chapter-contact{text-align:left}
+  .chapter-landing[data-layout="sparc"] .chapter-contact-actions{align-items:flex-start;justify-content:flex-start}
+}

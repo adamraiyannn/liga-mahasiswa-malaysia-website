@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "campuses": [
+    {
+      "id": "malaysia",
+      "institution": "Malaysia",
+      "name": "Liga Mahasiswa Malaysia",
+      "shortName": "Liga Mahasiswa Malaysia",
+      "principles": [
+        "Keadilan Sosial",
+        "Intelektualisme",
+        "Autonomi"
+      ],
+      "slogan": "One System, One Struggle",
+      "instagram": "ligamahasiswa.my",
+      "national": true
+    },
+    {
+      "id": "um",
+      "institution": "Universiti Malaya",
+      "name": "Liga Mahasiswa Universiti Malaya",
+      "shortName": "Liga Mahasiswa UM",
+      "principles": [
+        "Autonomi Kampus",
+        "Intelektualisme"
+      ],
+      "slogan": "Hidup Mahasiswa, Panjang Umur Perlawanan",
+      "instagram": "ligamahasiswa.um",
+      "national": false
+    },
+    {
+      "id": "usm",
+      "institution": "Universiti Sains Malaysia",
+      "name": "Liga Mahasiswa Universiti Sains Malaysia",
+      "shortName": "Liga Mahasiswa USM",
+      "principles": [
+        "Intelektualisme",
+        "Autonomi Mahasiswa",
+        "Mahasiswa Merakyat"
+      ],
+      "slogan": "One System, One Struggle",
+      "instagram": "ligamahasiswa.usm",
+      "national": false
+    },
+    {
+      "id": "sparc",
+      "institution": "Universiti Teknikal Malaysia Melaka",
+      "name": "Student Power And Rise of Campus Universiti Teknikal Malaysia Melaka",
+      "shortName": "SPARC UTeM",
+      "principles": [
+        "Intelektualisme",
+        "Autonomi Mahasiswa",
+        "Keadilan Sosial"
+      ],
+      "slogan": "SPARC Your Life! SPARC Your Curiosity!",
+      "instagram": "sparc.utem",
+      "national": false
+    },
+    {
+      "id": "utm",
+      "institution": "Universiti Teknologi Malaysia",
+      "name": "Liga Mahasiswa Universiti Teknologi Malaysia",
+      "shortName": "Liga Mahasiswa UTM",
+      "principles": [
+        "Intelektualisme",
+        "Autonomi Mahasiswa",
+        "Keadilan Sosial"
+      ],
+      "slogan": "Universiti Milik Mahasiswa, Bukan Milik Pentadbiran",
+      "instagram": "ligamahasiswautm",
+      "national": false
+    },
+    {
+      "id": "unisza",
+      "institution": "Universiti Sultan Zainal Abidin",
+      "name": "Liga Mahasiswa Universiti Sultan Zainal Abidin",
+      "shortName": "Liga Mahasiswa UniSZA",
+      "principles": [
+        "Autonomi Mahasiswa",
+        "Keadilan Sosial",
+        "Semangat Solidariti"
+      ],
+      "slogan": "Nyalakan Api Perlawanan",
+      "instagram": "ligamahasiswa.unisza",
+      "national": false
+    }
+  ]
+}

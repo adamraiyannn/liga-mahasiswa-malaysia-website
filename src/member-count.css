@@ -1,0 +1,25 @@
+/* Collective tally: equal upper/lower grid tracks keep the number at the
+   section's true centre, with the heading above and supporting actions below. */
+.landing-page #bilangan-ahli{--chapter-photo:url('/media/movement/landing-members.webp');width:100%;max-width:none;min-height:100svh;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:1fr auto 1fr;padding:calc(var(--header-height) + 24px) max(var(--gutter),calc((100vw - 1480px)/2 + var(--gutter)))}
+#bilangan-ahli h2{grid-row:1;align-self:end;padding-bottom:24px;font-size:var(--section-title);line-height:1.12;letter-spacing:-.04em;margin:0;text-wrap:balance}
+.member-count-body{display:contents}
+.member-count-number{grid-row:2;justify-self:center;width:min(100%,880px);container-type:inline-size;min-width:0;text-align:center}
+#bilangan-ahli .member-total{font-size:clamp(128px,34cqw,300px);line-height:1;letter-spacing:-.04em;font-weight:500;font-variant-numeric:tabular-nums;margin:0}
+.member-count-detail{grid-row:3;align-self:start;justify-self:center;min-width:0;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:20px;padding-top:24px;text-align:center}
+.member-count-label{font-size:clamp(24px,3vw,40px);line-height:1.2;letter-spacing:-.025em;margin:0}
+.member-count-links{display:flex;flex-wrap:wrap;justify-content:center;gap:16px 32px}
+.member-count-links a{min-height:44px}
+.member-count-status{color:var(--muted);font-size:16px;line-height:1.7;margin:0}
+.member-count-status:empty{display:none}
+.member-count-retry{min-height:44px;font-size:16px;text-decoration:underline;text-underline-offset:4px}
+.member-count-retry[hidden]{display:none}
+.member-count-retry:focus-visible{outline:2px solid var(--page-fg);outline-offset:4px}
+@media(max-width:700px){
+  .member-count-detail{gap:16px}
+}
+@media(max-width:360px){#bilangan-ahli .member-total{font-size:clamp(96px,36cqw,128px)}}
+@media(max-height:600px) and (min-width:701px){
+  .landing-page #bilangan-ahli{padding-block:calc(var(--header-height) + 12px)}
+  #bilangan-ahli .member-total{font-size:clamp(96px,22svh,132px)}
+  .member-count-detail{padding-top:16px;gap:12px}
+}
