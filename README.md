@@ -1,10 +1,4 @@
-# The Culture Index — intro recreation
-
-## Liga v2 continuation
-
-The active website is now served under `/v2/`. See `DEPLOYMENT.md` for free Cloudflare Pages hosting and private Google Drive committee sync. The deployment does not require a purchased domain or a payment method. The original intro documentation follows for provenance.
-
-A responsive HTML/CSS/TypeScript implementation of the introduction in `IMG_8998.MP4`. The typography is live text, animated with a GSAP timeline.
+# Liga Mahasiswa Malaysia
 
 ## Run
 
